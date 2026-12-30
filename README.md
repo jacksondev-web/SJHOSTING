@@ -17,4 +17,6 @@ Hospedagem profissional com a melhor performance do Brasil 🇧🇷 Servidores o
 - 💾 Backups automáticos pelo painel
 - 🎧 Suporte 24/7 via ticket e Discord
 ---
-💙 *SJ Hosting — Performance de verdade para o seu servidor*
+### 👨‍💻 Feito por Jackson Gabriel
+💻 Desenvolvedor Web · 🏢 [PrimeWeb](https://prime-webio.vercel.app) · 📸 [@primewebio](https://www.instagram.com/primewebio/)
+⭐ Gostou do projeto? Deixe uma estrela!
